@@ -1,0 +1,19 @@
+{
+  "age_reference": "1405/03",
+  "demo": false,
+  "quality": {
+    "principals": 3515794,
+    "active_inactive": 3206975,
+    "excluded_invalid_age_tenure": 12299,
+    "welfare_people": 13447932,
+    "nonprincipal_people": 9932138,
+    "nonprincipal_excluded_age": 4252642
+  },
+  "optional_columns": {
+    "urban": true,
+    "social_security": true,
+    "retired_asli": true,
+    "employed": true,
+    "jensiat": true
+  }
+}
